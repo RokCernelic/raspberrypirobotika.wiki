@@ -1,8 +1,12 @@
-### # Senzor oddaljenosti
+##Senzor oddaljenosti
+1. [[Vezje|vaja11_oddaljenost#-vezje]]
+2. [[Program|vaja11_oddaljenost#-program]]
 
+
+# Vezje
 ![](https://github.com/RokCernelic/raspberrypirobotika/blob/master/vaja11_oddaljenost.png)
 
-### Program vaja11_oddaljenost.py
+# Program
 
     #!/usr/bin/env python
 
