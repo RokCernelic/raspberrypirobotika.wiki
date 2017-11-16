@@ -6,6 +6,8 @@ Welcome to the raspberrypirobotika wiki!
 
 # vaja11_oddaljenost .py
 
+![](https://drive.google.com/open?id=12mvSLwEtUAti4g8rVa1WAtk0ITebQFe8)
+
     #!/usr/bin/env python
 
     # ==========
