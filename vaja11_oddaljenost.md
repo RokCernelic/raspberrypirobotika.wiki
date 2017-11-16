@@ -3,11 +3,11 @@
 2. [[Program|vaja11_oddaljenost#program]]
 
 
-# Vezje
+# 1. Vezje
 [[na vrh|vaja11_oddaljenost#senzor-za-merjenje-razdalje]]
 ![](https://github.com/RokCernelic/raspberrypirobotika/blob/master/vaja11_oddaljenost.png)
 
-# Program
+# 2. Program
 [[na vrh|vaja11_oddaljenost#senzor-za-merjenje-razdalje]]
 
     #!/usr/bin/env python
