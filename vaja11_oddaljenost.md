@@ -1,7 +1,8 @@
 # Senzor za merjenje razdalje
-1. [[Vezje|vaja11_oddaljenost#vezje]]
-2. [[Program|vaja11_oddaljenost#program]]
+1. [[Vezje|vaja11_oddaljenost#1-vezje]]
+2. [[Program|vaja11_oddaljenost#2-program]]
 
+***
 
 # 1. Vezje
 [[na vrh|vaja11_oddaljenost#senzor-za-merjenje-razdalje]]
@@ -9,6 +10,7 @@
 
 # 2. Program
 [[na vrh|vaja11_oddaljenost#senzor-za-merjenje-razdalje]]
+
 
     #!/usr/bin/env python
 
@@ -77,3 +79,6 @@
     except KeyboardInterrupt:
        print("Uporabnik je prekinil meritev.")
        GPIO.cleanup()
+
+
+[[na vrh|vaja11_oddaljenost#senzor-za-merjenje-razdalje]]
