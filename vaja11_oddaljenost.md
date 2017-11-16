@@ -1,6 +1,6 @@
 ## Senzor oddaljenosti
-1. [[Vezje|vaja11_oddaljenost#-vezje]]
-2. [[Program|vaja11_oddaljenost#-program]]
+1. [[Vezje|vaja11_oddaljenost#vezje]]
+2. [[Program|vaja11_oddaljenost#program]]
 
 
 # Vezje
