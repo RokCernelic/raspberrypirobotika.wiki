@@ -28,7 +28,7 @@
     GPIO.setmode(GPIO.BCM)
 
     # nastavitev TRIGGER in ECHO pina
-    GPIO_TRIGGER = 18
+    GPIO_TRIGGER = 23
     GPIO_ECHO = 24
 
     # ECHO je INput TRIGGER je OUTput (IN / OUT)
