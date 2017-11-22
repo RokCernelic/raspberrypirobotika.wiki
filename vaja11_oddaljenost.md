@@ -29,7 +29,7 @@
 
     # nastavitev TRIGGER in ECHO pina
     GPIO_TRIGGER = 23
-    GPIO_ECHO = 24
+    GPIO_ECHO = 22
 
     # ECHO je INput TRIGGER je OUTput (IN / OUT)
     GPIO.setup(GPIO_TRIGGER, GPIO.OUT)
